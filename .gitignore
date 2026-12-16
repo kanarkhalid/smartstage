@@ -1,5 +1,26 @@
+# Dependencies & build outputs
 node_modules/
 dist/
+build/
+coverage/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Prisma generated artifacts
+generated/
+backend/generated/
+
+# Temporary / local TP demo files
+insert_stages.sql
+database/
+mysql2-demo/
+smartstage-api/
+smartstage/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
